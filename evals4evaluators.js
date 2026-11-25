@@ -17,7 +17,7 @@ const feedbackBtnE4E = document.getElementById("feedback");
 const evaluatorsDropdown = document.getElementById("evaluatorsDropdown");
 const evaluatorIDSpan = document.getElementById("evaluatorID");
 const fluency = document.getElementById("fl");
-const flCommentRowEl = document.getElementById("flcomment");a
+const flCommentRowEl = document.getElementById("flcomment");
 const flCommentRow = flCommentRowEl ? flCommentRowEl.parentElement.parentElement : null;
 const intonation = document.getElementById("in");
 const inCommentRowEl = document.getElementById("incomment");
@@ -1188,7 +1188,8 @@ function absentsE4E() {
                 Reagenda la
                 Evaluación Aquí</a>
               <p style="font-family: Segoe UI; font-size: 12px; margin: 0 10%;">
-                 Ahí podrás comunicarte con un agente de Atención al Cliente, quien con gusto te brindará la asistencia que necesitas.
+                Ahí podrás seleccionar el
+                <b>horario que mejor se acomode</b> y agendarla por tu cuenta de forma rápida y sencilla.
               </p>
             </td>
           </tr>
