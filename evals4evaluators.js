@@ -1,6 +1,6 @@
 ( () => {
     const version = "Evaluators";
-    const versionnum = "2.8.1";
+    const versionnum = "2.9";
     // video tutorials only for kids intensivo and super intensivo
     const E4EjsonVersion = 3;
     window.appVersion = "Evaluators";
@@ -1046,13 +1046,12 @@ function absentsE4E() {
                 <b>nivel filtro</b>, si no presentas esta evaluación, serás
                 <b>reprogramado automáticamente para repetir el nivel</b>.
               </p>
-              <a href="https://meetings.hubspot.com/evaluacionese4kidse4adults/evaluaciones" target="_blank"
+              <a href="https://english4kidsonline.com/servicioalcliente/" target="_blank"
                 style="text-decoration: none; font-family: Segoe UI; background-color: #147b7b; padding: 1rem 10%; border-radius: 15px; font-weight: 700; color: white; font-size: 15px; margin: 1rem auto 0.5rem; display: inline-block;">
                 Reagenda la
                 Evaluación Aquí</a>
               <p style="font-family: Segoe UI; font-size: 12px; margin: 0 10%;">
-                Ahí podrás seleccionar el
-                <b>horario que mejor se acomode</b> y agendarla por tu cuenta de forma rápida y sencilla.
+               Ahí podrás comunicarte con un agente de Atención al Cliente, quien con gusto te brindará la asistencia que necesitas.
               </p>
             </td>
           </tr>
@@ -1544,8 +1543,7 @@ async function evaluatorsCopyResults() {
             <td colspan="2"
               style="font-size: 14px; font-family: Segoe UI; padding: 0 20px 30px; font-weight: 400; color: #044043; text-align: center;"
               align="center">
-              Te compartimos el siguiente enlace, donde podrás reagendar la evaluación de forma rápida y
-              sencilla.<br>
+              Te compartimos el siguiente enlace, donde podrás comunicarte con un agente de Atención al Cliente, quien con gusto te ayudara a reagendar la evaluación de forma rápida y sencilla.<br>
               <a href="https://meetings.hubspot.com/evaluacionese4kidse4adults/evaluaciones" target="_blank"
                 style="text-decoration: none; font-family: Segoe UI; background-color: #14767B; padding: 1rem 10%; border-radius: 15px; font-weight: 700; color: white; font-size: 15px; margin: 1rem auto; display: inline-block;">
                 Reprogramar Evaluación Aquí
@@ -3945,9 +3943,9 @@ function ReScheduleEmail() {
               style="font-size: 14px; font-family: Segoe UI; padding: 0 20px 30px; font-weight: 400; color: #044043; text-align: center;"
               align="center">
               <p style="font-family: Segoe UI; margin: 1rem 15%">
-                Te compartimos el siguiente enlace, donde podrás reagendar la evaluación de forma rápida y sencilla:
+                Te compartimos el siguiente enlace, donde podrás comunicarte con un agente de Atención al Cliente, quien con gusto te ayudara a reagendar la evaluación de forma rápida y sencilla.
               </p>
-              <a href="https://meetings.hubspot.com/evaluacionese4kidse4adults/evaluaciones" target="_blank"
+              <a href="https://english4kidsonline.com/servicioalcliente/" target="_blank"
                 style="text-decoration: none; font-family: Segoe UI; background-color: #147b7b; padding: 1rem 10%; border-radius: 15px; font-weight: 700; color: white; font-size: 15px; margin: 1rem auto; display: inline-block;">
                 Reprogramar Evaluación Aquí
               </a>
