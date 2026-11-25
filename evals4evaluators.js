@@ -1188,8 +1188,7 @@ function absentsE4E() {
                 Reagenda la
                 Evaluación Aquí</a>
               <p style="font-family: Segoe UI; font-size: 12px; margin: 0 10%;">
-                Ahí podrás seleccionar el
-                <b>horario que mejor se acomode</b> y agendarla por tu cuenta de forma rápida y sencilla.
+                  Ahí podrás comunicarte con un agente de Atención al Cliente, quien con gusto te brindará la asistencia que necesitas.
               </p>
             </td>
           </tr>
