@@ -1183,7 +1183,7 @@ function absentsE4E() {
                 <b>nivel filtro</b>, si no presenta esta evaluación, será
                 <b>reprogramado automáticamente para repetir el nivel</b>.
               </p>
-              <a href="https://meetings.hubspot.com/evaluacionese4kidse4adults/evaluaciones" target="_blank"
+              <a href="https://english4kidsonline.com/servicioalcliente/" target="_blank"
                 style="text-decoration: none; font-family: Segoe UI; background-color: #147b7b; padding: 1rem 10%; border-radius: 25px; font-weight: 700; color: white; font-size: 14px; margin: 1rem auto 0.5rem; display: inline-block;">
                 Reagenda la
                 Evaluación Aquí</a>
